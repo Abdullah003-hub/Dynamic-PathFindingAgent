@@ -1,0 +1,41 @@
+--------Commit History------------------
+
+Commit 1 – Base GUI
+
+git add .
+git commit -m "Initial GUI layout with grid and controls"
+git push
+
+Commit 2 – Add A* Algorithm
+
+git add .
+git commit -m "Implemented A* search algorithm"
+git push
+
+Commit 3 – Add Greedy Search
+
+git add .
+git commit -m "Added Greedy Best-First Search"
+git push
+
+Commit 4 – Add Heuristics
+
+git add .
+git commit -m "Added Manhattan and Euclidean heuristics"
+git push
+
+Commit 5 – Dynamic Obstacles
+
+git add .
+git commit -m "Implemented dynamic obstacle spawning"
+git push
+
+Commit 6 – UI Improvements
+
+git add .
+git commit -m "Improved control panel layout and resizing"
+git push
+
+To View entire Commit history 
+
+git log
